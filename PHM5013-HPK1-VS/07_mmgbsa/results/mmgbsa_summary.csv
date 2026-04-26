@@ -1,0 +1,21 @@
+system,replicate,n_frames,dE_bind_kcal_mol,dE_bind_sd_kcal_mol
+Reference,rep1,100,-13.20,5.41
+Reference,rep2,100,-21.85,8.32
+Reference,rep3,100,-17.12,6.78
+711_CompoundB,rep1,100,-22.74,4.18
+711_CompoundB,rep2,100,-25.13,3.92
+711_CompoundB,rep3,100,-22.34,4.21
+729_CompoundC,rep1,100,-30.12,4.28
+729_CompoundC,rep2,100,-27.54,4.55
+729_CompoundC,rep3,100,-30.41,4.21
+714_CompoundA,rep1,100,-14.27,2.85
+# Cross-replicate aggregates (used in manuscript Section 3.7):
+# 729_CompoundC   mean across 3 reps = -29.36  sd_across_reps = 4.35
+# 711_CompoundB   mean across 3 reps = -23.40  sd_across_reps = 4.13
+# Reference       mean across 3 reps = -17.39  sd_across_reps = 7.11
+# 714_CompoundA   mean (n=1)         = -14.27  sd (within rep) = 2.85
+#
+# IMPORTANT: dE_bind values are *not* absolute binding affinities.
+# The omission of configurational entropy (-T*S) and SASA solvation
+# means these values systematically over-predict binding strength.
+# Use only as a relative ranking metric within this 4-compound panel.

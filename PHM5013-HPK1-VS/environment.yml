@@ -1,0 +1,25 @@
+name: phm5013-hpk1-vs
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - seaborn
+  - jupyter
+  # Cheminformatics
+  - rdkit=2025.09.*
+  - openbabel=3.1.*
+  # Docking
+  - pip
+  - pip:
+      - meeko==0.7.1
+      - vina==1.2.5
+      - parmed
+# AMBER 24 must be installed separately (not on conda):
+#   See https://ambermd.org/GetAmber.php
+# OpenEye ROCS is commercial; replace with shape-it (Silicos-it) for an
+#   open-source alternative.

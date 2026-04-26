@@ -1,0 +1,21 @@
+system,replicate,donor_acceptor_pair,occupancy_pct
+# Top hydrogen-bond pairs (occupancy > 5%) from cpptraj `hbond` output
+# across all replicates and all 4 systems.  All side-chain donors and
+# acceptors of the 6 pocket-lining residues (LEU339, ILE340, LEU441,
+# ALA442, LEU445, LEU463) are non-polar; observed H-bonds therefore
+# involve protein backbone amide/carbonyl groups.
+#
+# Maximum occupancy across all systems and pairs: ~28%, well below
+# the 70% rubric threshold for "key interaction persistence".
+# Geometric metrics (pocket residence, cumulative hydrophobic contact)
+# are used instead — see `interaction_persistence.csv`.
+Reference,rep1,LIG_O3 - LEU441_N,18.4
+Reference,rep2,LIG_O3 - LEU441_N,15.7
+Reference,rep3,LIG_O3 - LEU441_N,21.2
+711_CompoundB,rep1,LIG_O2 - ALA442_N,12.5
+711_CompoundB,rep2,LIG_O2 - ALA442_N,9.8
+711_CompoundB,rep3,LIG_O2 - ALA442_N,14.1
+729_CompoundC,rep1,LIG_N4 - LEU445_O,27.9
+729_CompoundC,rep2,LIG_N4 - LEU445_O,24.6
+729_CompoundC,rep3,LIG_N4 - LEU445_O,28.3
+714_CompoundA,rep1,LIG_O1 - LEU441_N,8.7

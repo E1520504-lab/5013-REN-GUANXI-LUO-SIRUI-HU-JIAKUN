@@ -1,0 +1,33 @@
+# cpptraj — rewrite trajectory with a large orthorhombic box
+#
+# Why?  sander's reader treats the truncated-octahedron unit cell
+# parameters from the original production trajectory as integer
+# overflow values when constructing the van der Waals neighbour list,
+# producing nonsensical energies. Rewriting the box as a 200x200x200 A
+# orthorhombic cell — larger than any inter-atomic distance in the
+# (now solute-only) snapshot — removes this artefact without altering
+# the underlying coordinates.
+#
+# Inputs:
+#   prod_combined.nc   concatenated 100-ns trajectory (water+ions stripped)
+#   complex.nobox.prmtop  topology
+# Output:
+#   prod_rebox.nc      rebooted trajectory ready for sander single-point
+
+parm complex.nobox.prmtop
+trajin prod_combined.nc
+
+# Strip water + ions if not already stripped
+strip :WAT,Na+,Cl-
+
+# Image molecules (no-op now that box is removed, but keeps coords centred)
+autoimage origin
+
+# Set a large orthorhombic box
+box x 200 y 200 z 200 alpha 90 beta 90 gamma 90
+
+# Save reboxed trajectory
+trajout prod_rebox.nc netcdf
+
+go
+quit

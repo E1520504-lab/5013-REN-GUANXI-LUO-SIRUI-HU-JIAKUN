@@ -1,0 +1,24 @@
+Production: NPT at 300 K and 1 atm with Monte Carlo barostat, 50 ns per segment
+ &cntrl
+   imin     = 0,
+   irest    = 1,
+   ntx      = 5,
+   nstlim   = 25000000, ! 50 ns at 2 fs (segment 1; segment 2 identical)
+   dt       = 0.002,
+   ntc      = 2,        ! SHAKE on bonds to H
+   ntf      = 2,
+   ntb      = 2,        ! constant pressure
+   ntp      = 3,        ! Monte Carlo barostat
+   barostat = 2,        ! Monte Carlo
+   pres0    = 1.0,
+   taup     = 1.0,
+   cut      = 10.0,     ! PME real-space cutoff
+   ntpr     = 5000,     ! print energies every 10 ps
+   ntwx     = 5000,     ! save coords every 10 ps
+   ntwr    = 50000,
+   ntt      = 3,        ! Langevin thermostat
+   gamma_ln = 1.0,
+   temp0    = 300.0,
+   ntr      = 0,
+   iwrap    = 1,
+ /

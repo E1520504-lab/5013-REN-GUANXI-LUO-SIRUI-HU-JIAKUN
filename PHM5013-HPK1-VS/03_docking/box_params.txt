@@ -1,0 +1,16 @@
+# AutoDock Vina configuration block — main screening box
+# Box centre derived from compound-1 blind-dock pose (module 01).
+
+receptor = 6NG0_dimer.pdbqt        # or 6NG0_monomer.pdbqt for monomer campaign
+
+center_x = -45.13
+center_y = -54.11
+center_z = -43.52
+
+size_x = 24.2
+size_y = 24.2
+size_z = 24.2
+
+exhaustiveness = 32
+num_modes = 20
+energy_range = 4

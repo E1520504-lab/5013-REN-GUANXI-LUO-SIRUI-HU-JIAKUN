@@ -1,0 +1,30 @@
+# cpptraj — geometric interaction analysis
+#
+# Computes for every frame:
+#   - centre-of-mass distance between ligand and the 6 pocket residues
+#   - shortest heavy-atom distance from ligand to each pocket residue
+#   - hydrogen-bond occupancies (cumulative, all donors/acceptors)
+#
+# Pocket residues (chain A): LEU339, ILE340, LEU441, ALA442, LEU445, LEU463
+
+parm complex.prmtop
+trajin prod_combined.nc
+
+# RMS-fit on protein CA so that distance metrics are pocket-frame
+rms first :1-568@CA mass
+
+# Centre-of-mass distance: ligand vs pocket-residues geometric centre
+distance pocket_com :LIG :339,340,441,442,445,463 out pocket_com_dist.dat
+
+# Per-residue minimum heavy-atom distance from ligand
+nativecontacts :LIG :339   out contacts_339.dat name c339 distance 8.0
+nativecontacts :LIG :340   out contacts_340.dat name c340 distance 8.0
+nativecontacts :LIG :441   out contacts_441.dat name c441 distance 8.0
+nativecontacts :LIG :442   out contacts_442.dat name c442 distance 8.0
+nativecontacts :LIG :445   out contacts_445.dat name c445 distance 8.0
+nativecontacts :LIG :463   out contacts_463.dat name c463 distance 8.0
+
+# Hydrogen bonds — all donors and acceptors involving ligand
+hbond :LIG out hbonds.dat avgout hbond_avg.dat
+go
+quit

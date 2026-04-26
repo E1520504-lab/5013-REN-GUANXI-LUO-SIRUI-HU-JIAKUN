@@ -1,0 +1,21 @@
+# Pocket-lining residues for the targeted HPK1 allosteric site
+# (C-lobe hydrophobic groove; partner-protomer activation-loop binding site)
+#
+# Identified by visual inspection of the compound 1 docked pose in the
+# monomeric 6NG0 chain-A receptor: residues with at least one heavy atom
+# within 4 A of any compound-1 heavy atom.
+#
+# All six residues have non-polar (hydrocarbon) side chains, consistent
+# with the pocket's native function as a hydrophobic groove that
+# accommodates the apolar activation-loop backbone of the partner
+# protomer.
+#
+# Residue numbers below correspond to PDB 6NG0 chain A.
+#
+# Residue   Type      Side-chain
+LEU339      Leu       hydrophobic
+ILE340      Ile       hydrophobic
+LEU441      Leu       hydrophobic
+ALA442      Ala       hydrophobic
+LEU445      Leu       hydrophobic
+LEU463      Leu       hydrophobic

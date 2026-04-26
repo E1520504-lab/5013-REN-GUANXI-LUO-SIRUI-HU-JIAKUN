@@ -1,0 +1,21 @@
+rank,ligand_id,top1_kcal_mol,notes
+1,0_729_22_0,-9.468,CompoundC (selected)
+2,0_711_8_0,-9.194,CompoundB (selected)
+3,0_711_8_0,-9.130,CompoundB pose variant
+4,0_740_29_0,-9.122,
+5,0_729_24_0,-9.083,CompoundC pose variant
+6,0_729_22_0,-9.059,CompoundC pose variant
+7,0_729_22_0,-9.039,CompoundC pose variant
+8,0_825_49_0,-9.013,
+9,0_713_49_0,-9.011,
+10,untitled-query-1_0,-8.995,Reference (compound 1)
+11,0_729_24_0,-8.992,CompoundC pose variant
+12,0_729_22_0,-8.949,CompoundC pose variant
+13,untitled-query-1,-8.939,Reference pose variant
+14,0_713_49_0,-8.912,
+15,0_838_16_0,-8.905,
+16,0_777_29_0,-8.849,
+17,0_724_5_0,-8.842,
+18,0_738_33_0,-8.838,
+19,0_748_30_0,-8.838,
+20,0_717_22_0,-8.825,

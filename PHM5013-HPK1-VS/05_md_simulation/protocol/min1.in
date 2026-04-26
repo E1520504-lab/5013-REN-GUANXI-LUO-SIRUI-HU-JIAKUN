@@ -1,0 +1,11 @@
+Stage 1 minimization: solvent + ions, with positional restraints on solute heavy atoms
+ &cntrl
+   imin     = 1,        ! minimisation
+   maxcyc   = 2000,     ! total cycles
+   ncyc     = 1000,     ! steepest descent cycles before switching to CG
+   ntb      = 1,        ! constant-volume periodic boundary
+   ntr      = 1,        ! restraints on
+   restraintmask = '!:WAT,Cl-,Na+ & !@H=',
+   restraint_wt  = 300.0,  ! kcal/mol/A^2 — strong heavy-atom restraint
+   cut      = 10.0,
+ /

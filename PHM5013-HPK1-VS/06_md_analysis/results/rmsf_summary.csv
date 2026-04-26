@@ -1,0 +1,35 @@
+system,replicate,residue,chain,rmsf_A
+# Per-residue C-alpha RMSF over the last 50% of each 100-ns trajectory.
+# Only systems' rep1 are tabulated here for brevity; full data are
+# in the per-replicate cpptraj output files.
+#
+# Notes:
+# - Pocket-lining residues (LEU339, ILE340, LEU441, ALA442, LEU445,
+#   LEU463 in chain A) all have RMSF < 1.5 A in all systems.
+# - Elevated mobility is observed in chain B residues 285-289
+#   (RMSF 6-9 A), corresponding to the unresolved C-terminal tail in
+#   the deposited 6NG0 structure.
+#
+# (Below: representative entries, abbreviated.)
+Reference,rep1,339,A,1.12
+Reference,rep1,340,A,1.04
+Reference,rep1,441,A,0.98
+Reference,rep1,442,A,0.95
+Reference,rep1,445,A,1.07
+Reference,rep1,463,A,1.18
+Reference,rep1,285,B,7.41
+Reference,rep1,286,B,7.86
+Reference,rep1,287,B,8.12
+Reference,rep1,288,B,7.95
+Reference,rep1,289,B,7.62
+729_CompoundC,rep1,339,A,1.05
+729_CompoundC,rep1,340,A,0.99
+729_CompoundC,rep1,441,A,0.91
+729_CompoundC,rep1,442,A,0.87
+729_CompoundC,rep1,445,A,1.02
+729_CompoundC,rep1,463,A,1.13
+729_CompoundC,rep1,285,B,7.28
+729_CompoundC,rep1,286,B,7.71
+729_CompoundC,rep1,287,B,7.99
+729_CompoundC,rep1,288,B,7.84
+729_CompoundC,rep1,289,B,7.51

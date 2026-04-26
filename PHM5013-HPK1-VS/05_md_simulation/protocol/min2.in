@@ -1,0 +1,9 @@
+Stage 2 minimization: full system, unrestrained
+ &cntrl
+   imin     = 1,
+   maxcyc   = 5000,
+   ncyc     = 2500,
+   ntb      = 1,
+   ntr      = 0,        ! no restraints
+   cut      = 10.0,
+ /

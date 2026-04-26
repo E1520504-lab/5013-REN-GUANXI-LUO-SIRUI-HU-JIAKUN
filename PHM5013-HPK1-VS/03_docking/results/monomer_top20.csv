@@ -1,0 +1,21 @@
+rank,ligand_id,top1_kcal_mol,notes
+1,0_711_8_0,-9.116,CompoundB (selected)
+2,0_714_4_0,-8.962,CompoundA (selected)
+3,0_713_49_0,-8.861,
+4,untitled-query-1,-8.825,Reference (compound 1)
+5,0_838_16_0,-8.815,
+6,0_748_30_0,-8.749,
+7,0_777_29_0,-8.733,
+8,untitled-query-1_0,-8.725,Reference pose variant
+9,0_766_42_0,-8.711,
+10,0_712_31_0,-8.687,
+11,0_714_13_0,-8.653,CompoundA pose variant
+12,0_825_49_0,-8.633,
+13,0_797_49_0,-8.627,
+14,0_724_5_0,-8.625,
+15,0_729_24_0,-8.617,CompoundC (lower-rank pose; selected for MD as dimer-selective)
+16,0_750_46_0,-8.599,
+17,0_740_29_0,-8.581,
+18,0_753_13_0,-8.580,
+19,0_758_37_0,-8.569,
+20,0_728_9_0,-8.562,

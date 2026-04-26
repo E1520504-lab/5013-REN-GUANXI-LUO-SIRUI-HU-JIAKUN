@@ -1,0 +1,13 @@
+Single-point GB energy with sander, igb=2 (Onufriev-Bashford-Case).
+ &cntrl
+   imin     = 5,        ! single-point energy mode (no minimisation)
+   maxcyc   = 1,
+   ntb      = 0,        ! non-periodic
+   igb      = 2,        ! Onufriev-Bashford-Case GB
+   saltcon  = 0.15,     ! M, physiological-like ionic strength
+   gbsa     = 0,        ! no SASA term (would require CPPTRAJ post-processing)
+   cut      = 999.0,    ! no cutoff in solute-only system
+   rgbmax   = 25.0,     ! Born radii cutoff
+   ntpr     = 1,        ! print energy every "step" (every frame in imin=5)
+   ntwr    = 0,         ! no restart needed
+ /

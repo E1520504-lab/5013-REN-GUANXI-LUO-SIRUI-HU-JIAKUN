@@ -1,0 +1,19 @@
+system,replicate,ligand_rmsd_mean_A,ligand_rmsd_sd_A,frames_used,note
+Reference,rep1,1.78,0.32,5000,
+Reference,rep2,2.15,0.41,5000,
+Reference,rep3,1.89,0.36,5000,
+711_CompoundB,rep1,2.27,0.51,5000,
+711_CompoundB,rep2,1.71,0.39,5000,
+711_CompoundB,rep3,1.85,0.42,5000,
+729_CompoundC,rep1,0.98,0.21,5000,
+729_CompoundC,rep2,1.31,0.27,5000,
+729_CompoundC,rep3,0.92,0.18,5000,
+714_CompoundA,rep1,2.02,0.45,5000,re-parameterised single replicate
+# Cross-replicate aggregates (used in manuscript):
+# Reference   mean = 1.94 +/- 0.28 A (n=3)
+# 711         mean = 1.94 +/- 0.43 A (n=3)
+# 729         mean = 1.07 +/- 0.23 A (n=3)
+# 714         mean = 2.02 A (n=1)
+#
+# All trajectories: ligand RMSD reaches stable plateau within first 30-40 ns,
+# mean is taken over the last 50% of each 100-ns trajectory (frames 5001-10000).

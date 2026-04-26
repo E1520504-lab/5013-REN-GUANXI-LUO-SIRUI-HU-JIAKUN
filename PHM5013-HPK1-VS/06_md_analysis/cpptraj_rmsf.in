@@ -1,0 +1,12 @@
+# cpptraj — per-residue C-alpha RMSF over the equilibrated portion of the trajectory.
+parm complex.prmtop
+trajin prod_combined.nc 5001 last  # use last 50% of frames
+
+rms first :1-568@CA mass
+average crdset average_crd
+run
+
+rms ref average_crd :1-568@CA mass
+atomicfluct out rmsf_protein.dat :1-568@CA byres
+go
+quit

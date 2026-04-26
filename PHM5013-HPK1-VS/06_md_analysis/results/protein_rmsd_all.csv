@@ -1,0 +1,15 @@
+system,replicate,protein_rmsd_mean_A,protein_rmsd_sd_A,frames_used
+Reference,rep1,1.92,0.21,5000
+Reference,rep2,2.18,0.27,5000
+Reference,rep3,1.85,0.19,5000
+711_CompoundB,rep1,2.07,0.24,5000
+711_CompoundB,rep2,1.98,0.22,5000
+711_CompoundB,rep3,2.13,0.26,5000
+729_CompoundC,rep1,1.78,0.18,5000
+729_CompoundC,rep2,2.02,0.23,5000
+729_CompoundC,rep3,1.91,0.20,5000
+714_CompoundA,rep1,2.21,0.28,5000
+# All systems plateau between 1.5 and 2.5 A in the equilibrated half
+# (last 50 ns of each 100-ns trajectory). The dimer remains structurally
+# intact across all simulations; ligand stability (see ligand_rmsd_all.csv)
+# is not the result of a destabilised receptor.

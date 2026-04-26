@@ -1,0 +1,33 @@
+# tleap input — assemble HPK1 dimer + ligand complex
+#
+# Variables to substitute:
+#   {LIGAND_NAME}   3-letter residue name for the ligand (e.g. LIG)
+#   {LIGAND_PREP}   path to .prepi or .mol2 from antechamber
+#   {LIGAND_FRCMOD} path to .frcmod from parmchk2
+
+source leaprc.protein.ff14SB
+source leaprc.gaff
+source leaprc.water.tip3p
+
+# Load ligand parameters
+loadAmberPrep   {LIGAND_PREP}
+loadAmberParams {LIGAND_FRCMOD}
+
+# Load protein-ligand complex (PDB pre-prepared with ligand bound)
+complex = loadPdb 6NG0_dimer_with_lig.pdb
+
+# Solvate in truncated octahedral box, 10 A buffer
+solvateOct complex TIP3PBOX 10.0
+
+# Neutralise with Na+ / Cl-
+addions complex Na+ 0
+addions complex Cl- 0
+
+# Sanity check — should report no missing atoms or charge mismatches
+check complex
+charge complex
+
+# Save topology and coordinates
+saveAmberParm complex complex.prmtop complex.inpcrd
+
+quit

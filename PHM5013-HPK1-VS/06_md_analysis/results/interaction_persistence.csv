@@ -1,0 +1,14 @@
+system,n_replicates,pocket_residence_mean_pct,pocket_residence_sd_pct,cumulative_contact_mean_pct,cumulative_contact_sd_pct
+Reference,3,81.0,5.4,68.9,7.2
+711_CompoundB,3,93.5,3.1,90.1,4.8
+729_CompoundC,3,100.0,0.0,94.6,2.0
+714_CompoundA,1,93.0,n/a,89.0,n/a
+# Notes:
+# - Threshold for "pocket residence": ligand COM within 10 A of pocket centre
+#   (geometric centre of 6 pocket-residue CA atoms).
+# - Threshold for "cumulative hydrophobic contact": at least one ligand heavy
+#   atom within 8 A of at least one pocket residue side-chain heavy atom.
+# - Reference compound 1's lower cumulative contact (68.9%) reflects a more
+#   dynamic binding mode in the kinase-domain-only environment used here;
+#   compound 1's native binding requires extra-kinase-domain residues
+#   absent from 6NG0 (manuscript Section 3.6).

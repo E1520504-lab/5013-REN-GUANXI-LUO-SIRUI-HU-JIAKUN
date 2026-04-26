@@ -1,0 +1,28 @@
+# cpptraj — protein backbone and ligand heavy-atom RMSD over a 100-ns trajectory.
+# Inputs:
+#   complex.prmtop   topology with water and counterions
+#   prod1.nc, prod2.nc  two 50-ns production segments
+# Output:
+#   rmsd_protein.dat   protein backbone RMSD vs first frame
+#   rmsd_ligand.dat    ligand heavy-atom RMSD vs first frame
+#   prod_combined.nc   (optional) concatenated trajectory for downstream analysis
+
+parm complex.prmtop
+trajin prod1.nc
+trajin prod2.nc
+
+# Re-image and centre on protein
+autoimage origin
+
+# Save concatenated trajectory (for downstream modules)
+trajout prod_combined.nc netcdf
+
+# RMS-fit on protein CA
+rms first :1-568@CA out rmsd_protein.dat mass
+
+# Ligand RMSD vs first frame, with no further alignment
+# (because trajectory is already aligned on protein CA)
+rms ref-frame nofit :LIG out rmsd_ligand.dat mass
+
+go
+quit
